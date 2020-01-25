@@ -1,0 +1,5 @@
+== Useful links ==
+; [https://overpass-turbo.eu/]
+: The Turbo server for debugging of Overpass queries
+; [https://wiki.openstreetmap.org/wiki/Berlin]
+: Info about Berlin OSM community
