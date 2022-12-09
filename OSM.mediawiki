@@ -3,3 +3,6 @@
 : The Turbo server for debugging of Overpass queries
 ; [https://wiki.openstreetmap.org/wiki/Berlin]
 : Info about Berlin OSM community
+
+Learn the API:
+https://osm-queries.ldodds.com/tutorial/index.html
